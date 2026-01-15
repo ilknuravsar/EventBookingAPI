@@ -1,0 +1,13 @@
+# Visual Studio geçici dosyaları
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.docstates
+
+# VS Code dosyaları
+.vscode/
+
+# Paket yönetimi
+packages/
